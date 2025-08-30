@@ -1,0 +1,66 @@
+[
+  {
+    "brand": "Growatt",
+    "model": "MIN 5000TL-X",
+    "capacity_kw": 5,
+    "efficiency_percent": 98.4,
+    "mppt_inputs": 2,
+    "output_voltage": "230V"
+  },
+  {
+    "brand": "SMA",
+    "model": "Sunny Boy 5.0",
+    "capacity_kw": 5,
+    "efficiency_percent": 97.0,
+    "mppt_inputs": 2,
+    "output_voltage": "230V"
+  },
+  {
+    "brand": "Huawei",
+    "model": "SUN2000-5KTL-L1",
+    "capacity_kw": 5,
+    "efficiency_percent": 98.3,
+    "mppt_inputs": 2,
+    "output_voltage": "230V"
+  },
+  {
+    "brand": "Fronius",
+    "model": "Primo 5.0-1",
+    "capacity_kw": 5,
+    "efficiency_percent": 97.8,
+    "mppt_inputs": 2,
+    "output_voltage": "230V"
+  },
+  {
+    "brand": "MUST",
+    "model": "PH1800 Plus 5KVA",
+    "capacity_kw": 4,
+    "efficiency_percent": 90.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V"
+  },
+  {
+    "brand": "MUST",
+    "model": "PV1800 VHM 5.2KVA",
+    "capacity_kw": 4.2,
+    "efficiency_percent": 93.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V"
+  },
+  {
+    "brand": "SOLIX",
+    "model": "SPF 5KW",
+    "capacity_kw": 5,
+    "efficiency_percent": 92.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V"
+  },
+  {
+    "brand": "SOLIX",
+    "model": "SPF 3KW",
+    "capacity_kw": 3,
+    "efficiency_percent": 91.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V"
+  }
+]

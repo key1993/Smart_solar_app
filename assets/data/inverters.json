@@ -1,0 +1,254 @@
+[
+  {
+    "brand": "Growatt",
+    "model": "MIN 5000TL-X",
+    "capacity_kw": 5,
+    "efficiency_percent": 98.4,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "SMA",
+    "model": "Sunny Boy 5.0",
+    "capacity_kw": 5,
+    "efficiency_percent": 97.0,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "Huawei",
+    "model": "SUN2000-5KTL-L1",
+    "capacity_kw": 5,
+    "efficiency_percent": 98.3,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "Fronius",
+    "model": "Primo 5.0-1",
+    "capacity_kw": 5,
+    "efficiency_percent": 97.8,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "ABB / Fimer",
+    "model": "UNO-DM-6.0-TL-PLUS",
+    "capacity_kw": 6,
+    "efficiency_percent": 97.4,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "ABB / Fimer",
+    "model": "PVS-10-TL",
+    "capacity_kw": 10,
+    "efficiency_percent": 97.8,
+    "mppt_inputs": 2,
+    "output_voltage": "400V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "Huawei",
+    "model": "SUN2000-10KTL-M1",
+    "capacity_kw": 10,
+    "efficiency_percent": 98.6,
+    "mppt_inputs": 2,
+    "output_voltage": "400V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "Sunways",
+    "model": "STT 8KTL",
+    "capacity_kw": 8,
+    "efficiency_percent": 98.1,
+    "mppt_inputs": 2,
+    "output_voltage": "400V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "Sungrow",
+    "model": "SG10KTL-M",
+    "capacity_kw": 10,
+    "efficiency_percent": 98.4,
+    "mppt_inputs": 2,
+    "output_voltage": "400V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "Solis",
+    "model": "Solis-10K-5G",
+    "capacity_kw": 10,
+    "efficiency_percent": 97.8,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "Solix",
+    "model": "Grid 6KTL",
+    "capacity_kw": 6,
+    "efficiency_percent": 96.5,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "Fronius",
+    "model": "Symo 10.0-3-M",
+    "capacity_kw": 10,
+    "efficiency_percent": 98.0,
+    "mppt_inputs": 2,
+    "output_voltage": "400V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "SMA",
+    "model": "Sunny Tripower 15000TL",
+    "capacity_kw": 15,
+    "efficiency_percent": 98.3,
+    "mppt_inputs": 3,
+    "output_voltage": "400V",
+    "type": "on_grid"
+  },
+  {
+    "brand": "MUST",
+    "model": "PH1800 Plus 5KVA",
+    "capacity_kw": 4,
+    "efficiency_percent": 90.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "off_grid"
+  },
+  {
+    "brand": "SOLIX",
+    "model": "SPF 3KW",
+    "capacity_kw": 3,
+    "efficiency_percent": 91.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "off_grid"
+  },
+  {
+    "brand": "Must",
+    "model": "PH2700 Pro 6KVA",
+    "capacity_kw": 4.8,
+    "efficiency_percent": 91.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "off_grid"
+  },
+  {
+    "brand": "Must",
+    "model": "EP3000 Pro 3KVA",
+    "capacity_kw": 2.4,
+    "efficiency_percent": 88.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "off_grid"
+  },
+  {
+    "brand": "Deye",
+    "model": "SUN 3K-G03",
+    "capacity_kw": 3,
+    "efficiency_percent": 92.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "off_grid"
+  },
+  {
+    "brand": "Deye",
+    "model": "SUN 5K-G03",
+    "capacity_kw": 5,
+    "efficiency_percent": 93.5,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "off_grid"
+  },
+  {
+    "brand": "Axpert",
+    "model": "VP II 5KVA",
+    "capacity_kw": 4,
+    "efficiency_percent": 90.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "off_grid"
+  },
+  {
+    "brand": "Sofar",
+    "model": "ME3000SP",
+    "capacity_kw": 3,
+    "efficiency_percent": 94.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "off_grid"
+  },
+  {
+    "brand": "MUST",
+    "model": "PV1800 VHM 5.2KVA",
+    "capacity_kw": 4.2,
+    "efficiency_percent": 93.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "hybrid"
+  },
+  {
+    "brand": "SOLIX",
+    "model": "SPF 5KW",
+    "capacity_kw": 5,
+    "efficiency_percent": 92.0,
+    "mppt_inputs": 1,
+    "output_voltage": "230V",
+    "type": "hybrid"
+  },
+  {
+    "brand": "Must",
+    "model": "HBP1800 Series 10KW",
+    "capacity_kw": 10,
+    "efficiency_percent": 92.0,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "hybrid"
+  },
+  {
+    "brand": "Must",
+    "model": "HPS50 5.5KW",
+    "capacity_kw": 5.5,
+    "efficiency_percent": 93.5,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "hybrid"
+  },
+  {
+    "brand": "Deye",
+    "model": "SUN-8K-SG04LP3-EU",
+    "capacity_kw": 8,
+    "efficiency_percent": 97.9,
+    "mppt_inputs": 2,
+    "output_voltage": "400V",
+    "type": "hybrid"
+  },
+  {
+    "brand": "Axpert",
+    "model": "VM III 5.6KW",
+    "capacity_kw": 5.6,
+    "efficiency_percent": 94.0,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "hybrid"
+  },
+  {
+    "brand": "Sofar",
+    "model": "HYD 6000-EP",
+    "capacity_kw": 6,
+    "efficiency_percent": 97.5,
+    "mppt_inputs": 2,
+    "output_voltage": "230V",
+    "type": "hybrid"
+  }
+]

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Custom launch background matching app theme -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Emerald green gradient background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#D1FAE5"
+                android:endColor="#A7F3D0"
+                android:angle="270" />
+        </shape>
+    </item>
+</layer-list>

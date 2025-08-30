@@ -1,0 +1,233 @@
+[
+  {
+    "brand": "Jinko",
+    "models": [
+      {
+        "model": "Jinko 300W",
+        "power_watt": 300
+      },
+      {
+        "model": "Jinko 330W",
+        "power_watt": 330
+      },
+      {
+        "model": "Jinko 370W",
+        "power_watt": 370
+      },
+      {
+        "model": "Jinko 410W",
+        "power_watt": 410
+      },
+      {
+        "model": "Jinko 445W",
+        "power_watt": 445
+      },
+      {
+        "model": "Jinko 480W",
+        "power_watt": 480
+      },
+      {
+        "model": "Jinko 510W",
+        "power_watt": 510
+      },
+      {
+        "model": "Jinko 555W",
+        "power_watt": 555
+      }
+    ]
+  },
+  {
+    "brand": "LONGi",
+    "models": [
+      {
+        "model": "LONGi 310W",
+        "power_watt": 310
+      },
+      {
+        "model": "LONGi 340W",
+        "power_watt": 340
+      },
+      {
+        "model": "LONGi 390W",
+        "power_watt": 390
+      },
+      {
+        "model": "LONGi 420W",
+        "power_watt": 420
+      },
+      {
+        "model": "LONGi 450W",
+        "power_watt": 450
+      },
+      {
+        "model": "LONGi 500W",
+        "power_watt": 500
+      },
+      {
+        "model": "LONGi 540W",
+        "power_watt": 540
+      }
+    ]
+  },
+  {
+    "brand": "Canadian Solar",
+    "models": [
+      {
+        "model": "Canadian Solar 305W",
+        "power_watt": 305
+      },
+      {
+        "model": "Canadian Solar 335W",
+        "power_watt": 335
+      },
+      {
+        "model": "Canadian Solar 380W",
+        "power_watt": 380
+      },
+      {
+        "model": "Canadian Solar 415W",
+        "power_watt": 415
+      },
+      {
+        "model": "Canadian Solar 435W",
+        "power_watt": 435
+      },
+      {
+        "model": "Canadian Solar 475W",
+        "power_watt": 475
+      },
+      {
+        "model": "Canadian Solar 550W",
+        "power_watt": 550
+      }
+    ]
+  },
+  {
+    "brand": "Trina Solar",
+    "models": [
+      {
+        "model": "Trina Solar 310W",
+        "power_watt": 310
+      },
+      {
+        "model": "Trina Solar 345W",
+        "power_watt": 345
+      },
+      {
+        "model": "Trina Solar 400W",
+        "power_watt": 400
+      },
+      {
+        "model": "Trina Solar 430W",
+        "power_watt": 430
+      },
+      {
+        "model": "Trina Solar 460W",
+        "power_watt": 460
+      },
+      {
+        "model": "Trina Solar 500W",
+        "power_watt": 500
+      }
+    ]
+  },
+  {
+    "brand": "Philadelphia Solar",
+    "models": [
+      {
+        "model": "Philadelphia Solar 300W",
+        "power_watt": 300
+      },
+      {
+        "model": "Philadelphia Solar 350W",
+        "power_watt": 350
+      },
+      {
+        "model": "Philadelphia Solar 400W",
+        "power_watt": 400
+      },
+      {
+        "model": "Philadelphia Solar 450W",
+        "power_watt": 450
+      },
+      {
+        "model": "Philadelphia Solar 500W",
+        "power_watt": 500
+      },
+      {
+        "model": "Philadelphia Solar 550W",
+        "power_watt": 550
+      }
+    ]
+  },
+  {
+    "brand": "JA Solar",
+    "models": [
+      {
+        "model": "JA Solar 320W",
+        "power_watt": 320
+      },
+      {
+        "model": "JA Solar 350W",
+        "power_watt": 350
+      },
+      {
+        "model": "JA Solar 390W",
+        "power_watt": 390
+      },
+      {
+        "model": "JA Solar 420W",
+        "power_watt": 420
+      },
+      {
+        "model": "JA Solar 450W",
+        "power_watt": 450
+      },
+      {
+        "model": "JA Solar 490W",
+        "power_watt": 490
+      },
+      {
+        "model": "JA Solar 530W",
+        "power_watt": 530
+      },
+      {
+        "model": "JA Solar 590W",
+        "power_watt": 590
+      }
+    ]
+  },
+  {
+    "brand": "SunPower",
+    "models": [
+      {
+        "model": "SunPower 320W",
+        "power_watt": 320
+      },
+      {
+        "model": "SunPower 350W",
+        "power_watt": 350
+      },
+      {
+        "model": "SunPower 400W",
+        "power_watt": 400
+      },
+      {
+        "model": "SunPower 420W",
+        "power_watt": 420
+      },
+      {
+        "model": "SunPower 480W",
+        "power_watt": 480
+      },
+      {
+        "model": "SunPower 520W",
+        "power_watt": 520
+      },
+      {
+        "model": "SunPower 600W",
+        "power_watt": 600
+      }
+    ]
+  }
+]
